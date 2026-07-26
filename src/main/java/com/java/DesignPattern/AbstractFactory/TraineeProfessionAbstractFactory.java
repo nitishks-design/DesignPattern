@@ -1,0 +1,15 @@
+package com.java.DesignPattern.AbstractFactory;
+
+public class TraineeProfessionAbstractFactory extends AbstractFactory{
+    @Override
+    public Profession getProfession(String profession){
+        if (profession == null){
+            return null;
+        } else if (profession.equalsIgnoreCase("Engineer")) {
+            return new TraineeEngineer();
+        }else if (profession.equalsIgnoreCase("Teacher")){
+            return new TraineeTeacher();
+        }
+        return null;
+    }
+}
